@@ -1,7 +1,7 @@
 # Core
 torch>=2.0.0
 numpy>=1.26.0
-Pillow==10.1.0
+Pillow==12.2.0
 
 # Diffusion models
 diffusers
